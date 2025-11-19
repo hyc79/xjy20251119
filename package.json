@@ -1,0 +1,25 @@
+{
+  "name": "vending-machine-system",
+  "version": "1.0.0",
+  "description": "智能自动售货系统 - 基于JavaScript类与对象的现代化售货机管理平台",
+  "main": "vendingMachine.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "vending-machine",
+    "javascript",
+    "class",
+    "object",
+    "es6",
+    "web-interface"
+  ],
+  "author": "xujiayi",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
